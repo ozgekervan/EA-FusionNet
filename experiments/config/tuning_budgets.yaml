@@ -1,0 +1,37 @@
+baseline_structured:
+  logistic_C:
+  - 0.1
+  - 1.0
+  - 10.0
+  lightgbm_num_leaves:
+  - 31
+  - 63
+  catboost_depth:
+  - 4
+  - 6
+baseline_text:
+  tfidf_max_features:
+  - 50000
+  sentence_embedding_model:
+  - sentence-transformers/all-MiniLM-L6-v2
+ea_fusionnet:
+  fixed_budget_trials: 12
+  tuned_on: A4
+  search_space:
+    learning_rate:
+    - 0.0001
+    - 0.01
+    hidden_width:
+    - 64
+    - 128
+    - 256
+    dropout:
+    - 0.1
+    - 0.4
+    embedding_dim:
+    - 8
+    - 16
+    - 32
+    batch_size:
+    - 128
+    - 256

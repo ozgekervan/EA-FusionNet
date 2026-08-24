@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    1729,
+    2718,
+    3141,
+    5772,
+    8119
+  ],
+  "imbalance_handling": "class_weighted",
+  "imbalance_handling_scores": {
+    "unweighted": 0.7925763813314076,
+    "class_weighted": 0.7926336161169727
+  },
+  "threshold_grid": {
+    "start": 0.05,
+    "stop": 0.95,
+    "step": 0.01
+  }
+}

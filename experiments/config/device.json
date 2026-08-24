@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-08-22T20:02:21.570432+00:00",
+  "nvidia_smi": "NVIDIA RTX 4500 Ada Generation, 537.42, 24570 MiB",
+  "torch_version": "2.5.1+cu121",
+  "cuda_available": true,
+  "torch_cuda_version": "12.1",
+  "device_count": 1,
+  "device_index": 0,
+  "device_name": "NVIDIA RTX 4500 Ada Generation",
+  "total_memory_mb": 24569
+}

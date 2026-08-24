@@ -1,0 +1,11 @@
+learning_rate: 0.0003
+optimizer: adamw
+hidden_width: 128
+dropout: 0.1
+batch_size: 256
+max_epochs: 80
+early_stopping_patience: 10
+embedding_dim: 8
+gate_hidden_width: 64
+shared_hyperparameters_frozen_from: A4
+tuning_validation_macro_f1: 0.8325309392486051

@@ -1,0 +1,40 @@
+{
+  "numeric": [
+    "NumberOfEngines",
+    "Latitude",
+    "Longitude",
+    "event_year",
+    "event_month",
+    "event_dayofweek",
+    "event_hour",
+    "NumberOfEngines_missing",
+    "Latitude_missing",
+    "Longitude_missing",
+    "event_year_missing",
+    "event_month_missing",
+    "event_dayofweek_missing",
+    "event_hour_missing"
+  ],
+  "low_cardinality": [
+    "AirCraftCategory",
+    "AmateurBuilt",
+    "Scheduled",
+    "WeatherCondition",
+    "AirCraftDamage"
+  ],
+  "entity": [
+    "Make",
+    "Model",
+    "FAR",
+    "PurposeOfFlight",
+    "State"
+  ],
+  "entity_frequency": [
+    "Make_freq",
+    "Model_freq",
+    "FAR_freq",
+    "PurposeOfFlight_freq",
+    "State_freq"
+  ],
+  "text": "ProbableCause"
+}

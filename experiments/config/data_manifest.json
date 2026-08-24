@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-08-23T07:11:45.722012+00:00",
+  "source": "D:\\ozge-comert\\ntsb-aviation-accident-ml-nlp\\manuscript\\aviation_data.csv",
+  "sha256": "79bf5e587cd12e5570ebbfc45d10bc33c5d2598d1783ef4c6b4dcfd5b07ca498",
+  "raw_rows": 42863,
+  "raw_columns": 37,
+  "analytical_rows": 19555,
+  "split_counts": {
+    "train": 11547,
+    "validation": 2266,
+    "test": 5742
+  },
+  "group_col": null
+}
